@@ -1,0 +1,17 @@
+Date/Location:07-07-2021, Discord
+Attendees: Dip, Abir, Emamul
+Start Time: 11:30 pm
+End Time: 12:00 am
+
+**Decisions**
+=========
+***** PHP, HTML, CSS, JS Programming Language is selected for the project.
+***** Laravel is selected as a FrameWork.
+
+
+**Actions**
+=======
+***** Research about at least two coding standards.
+***** Create Github kanban Board
+***** Create GitHub repository
+
