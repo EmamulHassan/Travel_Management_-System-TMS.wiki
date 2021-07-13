@@ -1,11 +1,11 @@
 Date/Location:07-07-2021, Discord
-Attendees: Dip, Abir, Emamul
+Attendees: Md.Rownak Islam Dip, Md. Abir Hossain, Emamul Hassan 
 Start Time: 11:30 pm
-End Time: 12:00 am
+End Time: 1:00 am
 
 **Decisions**
 =========
-***** PHP, HTML, CSS, JS Programming Language is selected for the project.
+***** PHP Programming Language is selected for the project.
 ***** Laravel is selected as a FrameWork. For the frontend, we will use Bootstrap 4
 
 
