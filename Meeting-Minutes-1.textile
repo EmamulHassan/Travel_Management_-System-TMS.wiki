@@ -6,7 +6,7 @@ End Time: 12:00 am
 **Decisions**
 =========
 ***** PHP, HTML, CSS, JS Programming Language is selected for the project.
-***** Laravel is selected as a FrameWork.
+***** Laravel is selected as a FrameWork. For the frontend, we will use Bootstrap 4
 
 
 **Actions**
@@ -14,4 +14,5 @@ End Time: 12:00 am
 ***** Research about at least two coding standards.
 ***** Create Github kanban Board
 ***** Create GitHub repository
+***** Research about documentation tool
 
