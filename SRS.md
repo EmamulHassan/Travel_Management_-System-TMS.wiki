@@ -2,15 +2,13 @@
 
 ### for
 
-### Travel Management System
+# Travel Management System
 
-```
 Prepared by
 Emamul Hassan- 1731250042
 Md Abir Hossain- 1731597042
 Md. Rownak Islam Dip- 1731336042
-```
-```
+
 North South University
 Software Engineering (CSE - 327)
 ```
