@@ -166,72 +166,80 @@ Functional requirements define the fundamental actions that system must perform.
 1. Reservation/Booking
 2. Management
 
-Reservation/Booking:
+**Reservation/Booking:**
 
-1. As a user,
-    I want to Select a travel destination. so that I can travel to that destination.
-    Confirmation,
-       - User has to search for his desired destination.
-       - The system will Show him his desired location and give him the option to reserve that location.
-       - The system will also recommend some of the current famous travel destinations to the user on that page.
-2. As a user,
-    I want to order a travel package. so that I can get to travel my desired travel destination.
-    Confirmation,
-       - User has to his name, age, NID number/Passport number/Birth Certificate number, Contact num-
-          ber, Email id and House address.
-       - User has to choose an available Travel destination and a package from our collection.
-       - A user can choose a class from multiple travel classes (i.e Economy, Business, Premium etc.).
+1. As a user,<br>
+    I want to Select a travel destination. so that I can travel to that destination.<br>
+
+**Confirmation**,
+- User has to search for his desired destination.
+- The system will Show him his desired location and give him the option to reserve that location.
+- The system will also recommend some of the current famous travel destinations to the user on that page.
+2. As a user,<br>
+    I want to order a travel package. so that I can get to travel my desired travel destination.<br>
+
+**Confirmation**,
+- User has to his name, age, NID number/Passport number/Birth Certificate number, Contact number, Email id and House address.
+- User has to choose an available Travel destination and a package from our collection.
+- A user can choose a class from multiple travel classes (i.e Economy, Business, Premium etc.).
           Booking price will vary between different classes.
-       - User has to put a date and time.
-       - User will get the Confirmation as email and mobile text.
-3. As a user,
-    I want to update my order. so that, I can make changes to my travel package.
-    Confirmation,
+- User has to put a date and time.
+- User will get the Confirmation as email and mobile text.
+3. As a user,<br>
+    I want to update my order. so that, I can make changes to my travel package.<br>
+
+**Confirmation**,
 - User has to find his order by the order number given to him.
 - User has to select the edit option once he has found his order and make necessary updates.
 - User can update their travel information before the order gets confirmed by an admin. After an
     order is confirmed and paid, the user won’t be able to edit or update the travel details
-4. As a user,
-I want to Select a travel destination. so that I can travel to that destination.
-Confirmation,
+4. As a user,<br>
+I want to select a travel destination. so that I can travel to that destination.<br>
+
+**Confirmation**,
 - User has to search for his desired destination.
-- The system will Show him his desired location and give him the option to reserve that location.
+- The system will show him his desired location and give him the option to reserve that location.
 - The system will also recommend some of the current famous travel destinations to the user on that
 page.
-5. As a user,
+5. As a user,<br>
 I want to write feedbacks or reviews. so that, I can help people make a decision on which travel destination
-to choose or which package to choose for themselves.
-Confirmation,
+to choose or which package to choose for themselves.<br>
+
+**Confirmation**,
 - User has to go to Write Feedback page.
 - In that page, user must put their travel information i.e. Order ID, Name, Email, etc. and write
 feedback.
 - The system will save that feedback in database and immediately show that in Check Feedback page.
-6. As a user,
+6. As a user,<br>
 I want to check feedbacks or reviews. so that, I can make a decision on which travel destination to choose
-or which package to choose.
-Confirmation,
+or which package to choose.<br>
+
+**Confirmation**,
 - User can view other users feedback from Check Feedbacks page.
 
 Management:
 
-1. As an admin,
-    I want to login to the Admin Panel.
-    Confirmation,
-       - Admin must go to Admin Panel URL.
-       - They will enter their unique and correct admin username and password.
-       - If the login credentials matches it will land admin to the Admin Panel page.
-2. As an admin,
-    I want to manage the order details of a user upon request from that user.
-    Confirmation,
-       - Admin must go to Manage Order page in Admin Panel.
-       - From there he/she can change order details and save them for user.
-       - After a successful Save Changes user can see the changes in track order section.
-3. As an admin,
-    I want to confirm a user order.
-    Confirmation,
-       - Admin must go to Confirm Order page in Admin Panel.
-       - If there is no problem with the order, an admin can confirm the order with a button.
-       - After an order gets confirmed, a user cannot edit or request to edit changes to that order.
+1. As an admin,<br>
+    I want to login to the Admin Panel.<br>
+
+**Confirmation**,
+- Admin must go to Admin Panel URL.
+- They will enter their unique and correct admin username and password.
+- If the login credentials matches it will land admin to the Admin Panel page.
+2. As an admin,<br>
+    I want to manage the order details of a user upon request from that user.<br>
+
+**Confirmation**,
+- Admin must go to Manage Order page in Admin Panel.
+- From there he/she can change order details and save them for user.
+- After a successful Save Changes user can see the changes in track order section.
+3. As an admin,<br>
+    I want to confirm a user order.<br>
+
+**Confirmation**,
+- Admin must go to Confirm Order page in Admin Panel.
+- If there is no problem with the order, an admin can confirm the order with a button.
+- After an order gets confirmed, a user cannot edit or request to edit changes to that order.
 
 
 Chapter 3: Requirements 8
@@ -261,14 +269,8 @@ Safety Requirements:
 - System should be secured and use must not cause any harm to users.
 
 
-## Appendices
 
-#### 9
-
-
-#### 10
-
-Appendix A
+# Appendix A
 
 ## A Glossary
 
