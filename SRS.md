@@ -1,19 +1,11 @@
 # Software Requirements Specification <br>for <br>Travel Management System
 
 ### Prepared by
-Emamul Hassan- 1731250042
-Md Abir Hossain- 1731597042
-Md. Rownak Islam Dip- 1731336042
+Emamul Hassan- 1731250042 <br>Md Abir Hossain- 1731597042 <br>Md. Rownak Islam Dip- 1731336042
 
-North South University
-Software Engineering (CSE - 327)
-```
-7, July 2021
+## North South University <br>Software Engineering(CSE - 327) <br>7, July 2021
 
-
-## i
-
-- Revision History Contents
+### Revision History Contents
 - 1 Introduction
    - 1.1 Purpose
    - 1.2 Intended Audience
@@ -32,20 +24,10 @@ Software Engineering (CSE - 327)
 - Appendices
 - A Glossary
 
-
-#### 1
-
 # Revision History
-
-```
-Revision Date Author(s) Description
-1.0 03.07.2021 Emamul Hassan
-2.0 04.07.2021 Md Abir Hossain
-3.0 05.07.2021 Md. Rownak Islam
-Dip
-```
-
-#### 2
+1. 03.07.2021- Emamul Hassan
+2. 04.07.2021- Md Abir Hossain
+3. 05.07.2021- Md. Rownak Islam Dip
 
 ## Chapter 1
 
@@ -78,9 +60,6 @@ visit from home. A user can easily search a travel plan and travel their desired
     Testers can use this SRS to test the software as per requirements. This will make the testing more
     organised as from SRS testers can easily get the idea where to look and what error or bug they should
     be looking for.
-
-
-Chapter 1: Introduction 3
 
 ### 1.4 Product Scope
 
@@ -120,7 +99,6 @@ Objective of the website is to:
 2. Too much user at a same time can cause server traffic.
 
 
-#### 4
 
 ## Chapter 2
 
@@ -159,9 +137,6 @@ Operating environment for the Travel Management System is listed below:
 - Programming Language: PHP, Javascript.
 - Framework: Bootstrap, Laravel
 
-
-Chapter 2: Overall Description 5
-
 ### 2.4 Constraints
 
 - We have to develop the website in mentioned Languages in operating environment
@@ -177,19 +152,16 @@ Chapter 2: Overall Description 5
 - Users have decent knowledge of how websites work.
 
 
-#### 6
 
 ## Chapter 3
 
 # Requirements
 
-This section illustrates the functional requirements for TMS web interface which is having multiple different
-web pages that enables customer to select and reserve Travel Location online.
+This section illustrates the functional requirements for TMS web interface which is having multiple different web pages that enables customer to select and reserve Travel Location online.
 
 ### 3.1 Functional Requirements
 
-Functional requirements define the fundamental actions that system must perform. Two categories in Func-
-tional Requirements.
+Functional requirements define the fundamental actions that system must perform. Two categories in Functional Requirements.
 
 1. Reservation/Booking
 2. Management
@@ -201,8 +173,7 @@ Reservation/Booking:
     Confirmation,
        - User has to search for his desired destination.
        - The system will Show him his desired location and give him the option to reserve that location.
-       - The system will also recommend some of the current famous travel destinations to the user on that
-          page.
+       - The system will also recommend some of the current famous travel destinations to the user on that page.
 2. As a user,
     I want to order a travel package. so that I can get to travel my desired travel destination.
     Confirmation,
@@ -216,10 +187,6 @@ Reservation/Booking:
 3. As a user,
     I want to update my order. so that, I can make changes to my travel package.
     Confirmation,
-
-
-Chapter 3: Requirements 7
-
 - User has to find his order by the order number given to him.
 - User has to select the edit option once he has found his order and make necessary updates.
 - User can update their travel information before the order gets confirmed by an admin. After an
