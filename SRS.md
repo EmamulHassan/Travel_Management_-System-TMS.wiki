@@ -1,8 +1,4 @@
-# Software Requirements Specification
-
-# for
-
-# Travel Management System
+# Software Requirements Specification for Travel Management System
 
 ### Prepared by
 Emamul Hassan- 1731250042
