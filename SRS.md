@@ -1,6 +1,4 @@
-# Software Requirements Specification 
-for 
-Travel Management System
+# Software Requirements Specification <br>for <br>Travel Management System
 
 ### Prepared by
 Emamul Hassan- 1731250042
@@ -315,5 +313,3 @@ TMS: TMS stands for Travel Management System. A travel management system helps t
 track, and analyze travels. Typically, a travel management system refers to a platform that offers travel
 inventory, travel policies, and reporting, but this can also refer to the overall process of managing corporate
 travel.
-
-
