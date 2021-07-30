@@ -6,7 +6,7 @@ Link: [Installation](https://www.youtube.com/watch?v=tQCkVnkwfDg)
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation From a laravel project using Larecipe documentation tool (Link Given):
 Link: [Usage](https://www.youtube.com/watch?v=QigfcosF4bM)
 
-Example:
+## **Example:**
 Code:
 ![](https://drive.google.com/file/d/1-Qkt2y6Y8Ff_cE_ELnvhOXdunTdMj-Z6/view?usp=sharing)
 
