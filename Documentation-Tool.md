@@ -7,6 +7,8 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 Link: [Usage](https://www.youtube.com/watch?v=QigfcosF4bM)
 
 Example:
-![Code](https://drive.google.com/file/d/1-Qkt2y6Y8Ff_cE_ELnvhOXdunTdMj-Z6/view?usp=sharing)
+Code:
+![](https://drive.google.com/file/d/1-Qkt2y6Y8Ff_cE_ELnvhOXdunTdMj-Z6/view?usp=sharing)
 
-![Output](https://drive.google.com/file/d/1xCAHNhk4naqT_x2TTqvx-ATgPIspDaKk/view)
+Output:
+![](https://drive.google.com/file/d/1xCAHNhk4naqT_x2TTqvx-ATgPIspDaKk/view?usp=sharing)
