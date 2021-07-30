@@ -10,5 +10,5 @@ Link: [Usage](https://www.youtube.com/watch?v=QigfcosF4bM)
 Code:
 ![code](https://drive.google.com/file/d/1-Qkt2y6Y8Ff_cE_ELnvhOXdunTdMj-Z6/view?usp=sharing)
 
-Output:
+HTML Output:
 ![output](https://drive.google.com/file/d/1xCAHNhk4naqT_x2TTqvx-ATgPIspDaKk/view?usp=sharing)
