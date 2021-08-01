@@ -7,8 +7,8 @@ Follow the steps showed in the YouTube Video below to have an idea about how to 
 Link: [Usage](https://www.youtube.com/watch?v=QigfcosF4bM)
 
 ## **Example:**
-Code:
+Code:<br>
 ![code](https://i.ibb.co/HDZVZ1R/code.png)
 
-HTML Output:
+HTML Output:<br>
 ![output](https://i.ibb.co/sFHPMTd/output.png)
