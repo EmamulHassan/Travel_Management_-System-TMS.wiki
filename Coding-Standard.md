@@ -50,8 +50,8 @@ function writeMsg() { <br>
 writeMsg(); // call the function<br>
 
 `?>`
-### Properties:
-This guide intentionally avoids any recommendation regarding the use of $StudlyCaps, $camelCase, or $under_score property names. Whatever naming convention is used SHOULD be applied consistently within a reasonable scope. That scope may be vendor-level, package-level, class-level, or method-level.<br/>
+### Package and Module Names:
+Package or module name should in lower case and short. For multiple word variable the should in “lower_case_with_underscores”.<br/>
 
 ### Namespace and Class Names:
 Namespaces and classes MUST follow an "autoloading" PSR: [PSR-0, PSR-4]. This means each class is in a file by itself and is in a namespace of at least one level: a top-level vendor name. Class names MUST be declared in StudlyCaps. Code written for PHP 5.3 and after MUST use formal namespaces.<br/>
