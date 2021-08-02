@@ -33,16 +33,13 @@ class Foo<br>
 
 `?>`
 
-### Method Name:
-Method names MUST be declared in camelCase()  <br/>
+### Function Name:
+Function names MUST be declared in camelCase()  <br/>
 #### Example: 
-`<?php`<br>
-function writeMsg() { <br>
-  echo "Hello world!"; <br>
-} <br>
-writeMsg(); // call the function<br>
-
-`?>`
+public function confirmOrder($peremeter)<br/>
+    {<br/>
+      //codes<br/>
+    }<br/>
 ### Package and Module Names:
 Package or module name should in lower case and short. For multiple word variable the should in “lower_case_with_underscores”.<br/>
 
@@ -56,35 +53,14 @@ class Foo<br>
 {}<br>
 
 `?>`
-### Exception Names:
-Proper exception code should include:<br>
-try - A function using an exception should be in a "try" block. If the exception does not trigger, the code will continue as normal. However if the exception triggers, an exception is "thrown"<br>
-throw - This is how you trigger an exception. Each "throw" must have at least one "catch"<br>
-catch - A "catch" block retrieves an exception and creates an object containing the exception information<br>
-#### Example:(PHP 5.3 and later:)
-`<?php`<br>
-
-//create function with an exception<br>
-function checkNum($number) {<br>
-  if($number>1) {<br>
-    throw new Exception("Value must be 1 or below");<br>
-  }<br>
-  return true;<br>
-}<br>
-
-//trigger exception in a "try" block<br>
-try {<br>
-  checkNum(2);<br>
-  //If the exception is thrown, this text will not be shown<br>
-  echo 'If you see this, the number is 1 or below';<br>
-}<br>
-
-//catch exception<br>
-catch(Exception $e) {<br>
-  echo 'Message: ' .$e->getMessage();<br>
-}<br>
-
-`?>`
+### Conditional Statements:
+Conditional statement should be like shown in example.
+#### Example:
+@if (condition)<br>
+         //statements<br>
+ @endif<br>
+### Commenting:
+Inside blade templating commenting will be done like this {{-- comment--}}.
 ### Indentation:
 Indentation should always reflect logical structure. Use real tabs and not spaces, as this allows the most flexibility across clients.
 #### Example:
