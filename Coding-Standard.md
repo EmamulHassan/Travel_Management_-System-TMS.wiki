@@ -20,7 +20,7 @@ $täyte = 'mansikka';    // valid; 'ä' is (Extended) ASCII 228.<br>
 `?>`
 
 ### Constants Name:
-A constant is an identifier (name) for a simple value. As the name suggests, that value cannot change during the execution of the script (except for magic constants, which aren't actually constants). Constants are case-sensitive. By convention, constant identifiers are always uppercase. <br>
+A constant is an identifier (name) for a simple value. As the name suggests, that value cannot change during the execution of the script (except for magic constants, which aren't actually constants). Constants are case-sensitive. By convention, constant identifiers are always uppercase or uppercase with underscore separators. <br>
 #### Examples
 `<?php`<br>
 
@@ -40,11 +40,14 @@ define("__FOO__", "something"); <br>
 `?>`
 
 ### Method Name:
-Method name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.  <br/>
+Method names MUST be declared in camelCase()  <br/>
 #### Example: 
-def my_function():<br/>
- ….print("Hello from a function")<br/>
-
+`<?php`<br>
+function writeMsg() { <br>
+  echo "Hello world!"; <br>
+} <br>
+writeMsg(); // call the function<br>
+`?>`
 ### Package and Module Names:
 Package or module name should in lower case and short. For multiple word variable the should in **“lower_case_with_underscores”**. <br/>
 
