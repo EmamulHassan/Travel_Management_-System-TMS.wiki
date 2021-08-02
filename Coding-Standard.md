@@ -25,7 +25,6 @@ Class constants MUST be declared in all upper case with underscore separators. <
 `<?php`<br>
 
 namespace Vendor\Model;<br>
-
 class Foo<br>
 {<br>
     const VERSION = '1.0';<br>
@@ -38,7 +37,6 @@ class Foo<br>
 Method names MUST be declared in camelCase()  <br/>
 #### Example: 
 `<?php`<br>
-
 function writeMsg() { <br>
   echo "Hello world!"; <br>
 } <br>
