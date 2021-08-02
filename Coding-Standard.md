@@ -20,22 +20,17 @@ $täyte = 'mansikka';    // valid; 'ä' is (Extended) ASCII 228.<br>
 `?>`
 
 ### Constants Name:
-A constant is an identifier (name) for a simple value. As the name suggests, that value cannot change during the execution of the script (except for magic constants, which aren't actually constants). Constants are case-sensitive. By convention, constant identifiers are always uppercase or uppercase with underscore separators. <br>
+Class constants MUST be declared in all upper case with underscore separators. <br>
 #### Examples
 `<?php`<br>
 
-// Valid constant names<br>
-define("FOO",     "something");<br>
-define("FOO2",    "something else");<br>
-define("FOO_BAR", "something more");<br>
+namespace Vendor\Model;<br>
 
-// Invalid constant names<br>
-define("2FOO",    "something");<br>
-
-// This is valid, but should be avoided:<br>
-// PHP may one day provide a magical constant<br>
-// that will break your script<br>
-define("__FOO__", "something"); <br>
+class Foo<br>
+{<br>
+    const VERSION = '1.0';<br>
+    const DATE_APPROVED = '2012-06-01';<br>
+}<br>
 
 `?>`
 
