@@ -60,8 +60,7 @@ Namespaces and classes MUST follow an "autoloading" PSR: [PSR-0, PSR-4]. This me
 
 namespace Vendor\Model;<br>
 class Foo<br>
-{<br>
-}<br>
+{}<br>
 
 `?>`
 ### Exception Names:
