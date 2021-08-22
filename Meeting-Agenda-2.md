@@ -3,7 +3,7 @@
 
  Information Updates/Reminders 
 ============================= 
-* The next 2 weeks, we are going to work on documentation tool, used case diagram, use case details, and UI draft.
+* The next 2 weeks, we are going to work on documentation tool, Used Case Diagram, Database ER Diagram, and UI draft.
 
 
 Decisions Needed 
