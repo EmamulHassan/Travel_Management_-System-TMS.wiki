@@ -1,7 +1,7 @@
 # UI DESIGN:
 ### FrontEnd:
 **Index:**
-![Index](https://i.ibb.co/f4R7SYF/index-min.png) <br>
+![Index](https://i.ibb.co/FBYtR55/index-min.png) <br>
 **Trip Location:**
 ![Trip Location](https://i.ibb.co/Tc8W1kT/usTrip.png) <br> 
 **Book Trip:**
