@@ -16,10 +16,9 @@ End Time: 1:00 am
 ***** Create GitHub repository
 ***** Research about a documentation tool
 
-| Action                    	| Allocated Team Member(s) 	| Deadline 	|
-|---------------------------	|--------------------------	|----------	|
-| Research coding Standards 	|                          	|          	|
-| Documentation Tool        	|                          	|          	|
-
+| Action                    	| Allocated Team Member(s) 	| Deadline   	|
+|---------------------------	|--------------------------	|------------	|
+| Research coding Standards 	| Emamul Hassan            	| 19/07/2021 	|
+| Documentation Tool        	| Md. Abir Hossain         	| 19/07/2021 	|
 
 
