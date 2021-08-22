@@ -14,5 +14,12 @@ End Time: 1:00 am
 ***** Research about at least two coding standards.
 ***** Create Github kanban Board
 ***** Create GitHub repository
-***** Research about documentation tool
+***** Research about a documentation tool
+
+| Action                    	| Allocated Team Member(s) 	| Deadline 	|
+|---------------------------	|--------------------------	|----------	|
+| Research coding Standards 	|                          	|          	|
+| Documentation Tool        	|                          	|          	|
+
+
 
