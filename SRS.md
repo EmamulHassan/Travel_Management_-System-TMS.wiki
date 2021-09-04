@@ -168,35 +168,28 @@ Functional requirements define the fundamental actions that system must perform.
     I want to Select a travel destination. so that I can travel to that destination.<br>
 
 **Confirmation**,
-- User has to search for his desired destination.
+- User has to select his desired destination.
 - The system will Show him his desired location and give him the option to reserve that location.
-- The system will also recommend some of the current famous travel destinations to the user on that page.
 2. As a user,<br>
     I want to order a travel package. so that I can get to travel my desired travel destination.<br>
 
 **Confirmation**,
-- User has to his name, age, NID number/Passport number/Birth Certificate number, Contact number, Email id and House address.
+- User has to input his name, phone number, email(optional) in the travel form.
 - User has to choose an available Travel destination and a package from our collection.
-- A user can choose a class from multiple travel classes (i.e Economy, Business, Premium etc.).
-          Booking price will vary between different classes.
-- User has to put a date and time.
-- User will get the Confirmation as email and mobile text.
+- User has to put a date and suitable flight time.
 3. As a user,<br>
-    I want to update my order. so that, I can make changes to my travel package.<br>
+    I want to check my order. so that, I can know details of my travel.<br>
 
 **Confirmation**,
-- User has to find his order by the order number given to him.
-- User has to select the edit option once he has found his order and make necessary updates.
-- User can update their travel information before the order gets confirmed by an admin. After an
-    order is confirmed and paid, the user won’t be able to edit or update the travel details
+- User has to find 'track your order' option in the website.
+- User has to put his unique order id in the track order field.
+- User can then check the details of his travel destionation.
 4. As a user,<br>
 I want to select a travel destination. so that I can travel to that destination.<br>
 
 **Confirmation**,
-- User has to search for his desired destination.
-- The system will show him his desired location and give him the option to reserve that location.
-- The system will also recommend some of the current famous travel destinations to the user on that
-page.
+- User has to select for his desired destination.
+- The system will show details of his desired location and give him the option to reserve that location..
 5. As a user,<br>
 I want to write feedbacks or reviews. so that, I can help people make a decision on which travel destination
 to choose or which package to choose for themselves.<br>
@@ -237,6 +230,21 @@ Management:
 - If there is no problem with the order, an admin can confirm the order with a button.
 - After an order gets confirmed, a user cannot edit or request to edit changes to that order.
 
+4. As an admin,<br>
+    I want to check/manage feedbacks.<br>
+
+**Confirmation**,
+- Admin must go to manage feedback page in Admin Panel.
+- Admin can view feedbacks from the user.
+- Admin can remove any feedbacks if it violates the TOS.
+
+4. As an admin,<br>
+    I want to add branches for the company.<br>
+
+**Confirmation**,
+- Admin must go to manage branch page in Admin Panel.
+- Admin can view current branches information in manage branch.
+- Admin can add create any branch for the company in needed in future.
 
 Chapter 3: Requirements 8
 
