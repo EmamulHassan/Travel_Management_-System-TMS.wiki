@@ -1,12 +1,12 @@
 Date/Location: 13-Aug-2021, Discord
 Attendees: Md.Rownak Islam Dip, Md. Abir Hossain, Emamul Hassan
-Start Time: 9.30pm
-End Time: 11.30pm
+Start Time: 9.00pm
+End Time: 11.00pm
 
 Decisions
 =========
-* Used Case Diagram, Database ER Diagram, and UI are completed for the project.
-* Documentation tool “Larecipe” is selected and installed for the project.
+* Discussing remaining features of each member.
+* Laravel default testing tool is selected for testing purposes.
 
 Actions
 =======
