@@ -238,7 +238,7 @@ Management:
 - Admin can view feedbacks from the user.
 - Admin can remove any feedbacks if it violates the TOS.
 
-4. As an admin,<br>
+5. As an admin,<br>
     I want to add branches for the company.<br>
 
 **Confirmation**,
