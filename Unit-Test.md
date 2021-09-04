@@ -1,7 +1,5 @@
 # Unit Testing
 
----
-
 ## Php Unit Testing.
 
 1. PHP UNIT  will be used as a tester.
