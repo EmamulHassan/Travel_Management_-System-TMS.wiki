@@ -5,7 +5,7 @@ End Time: 11.00pm
 
 Decisions
 =========
-* Discussing remaining features of each member.
+* Group members are requested to complete their remaining features within a week.
 * Laravel default testing tool is selected for testing purposes.
 
 Actions
