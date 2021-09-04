@@ -69,24 +69,20 @@ help a user to book a flight and choose a travel class which will ease up the pr
 Features of this website(For Users):
 
 1. View Travel Options.
-2. Search Travel Locations.
-3. Make Reservations.
-4. Select Travel Class.
-5. Manage Reservations.
-6. Make Payment.
-7. Track Orders.
-8. Give Feedbacks.
-9. View Feedbacks.
-10. Email Notification.
+2. Make Reservations.
+3. Track Orders.
+4. Give Feedbacks.
+5. View Feedbacks.
 
 Features of this website(For Admins):
 
 1. Login Panel.
-2. Manage Order Section.
-3. Confirm Order Section.
-4. Add new Travel Options.
-5. Update Existing Travel Option.
-6. View Customer Feedbacks.
+2. Register Panel.
+3. Manage Order Section.
+4. Create Branch Section.
+5. Manage Branch Section.
+6. Manage Feedback Section.
+7. View Customer Feedbacks.
 
 Objective of the website is to:
 
