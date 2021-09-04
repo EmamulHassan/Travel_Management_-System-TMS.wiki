@@ -1,12 +1,12 @@
-# Order
+# Unit Testing
 
 ---
 
 ## Php Unit Testing.
 
-1. PHP UNIT  will be used as tester
-2. PHP UNIT is already installed in laravel
-3. Inside compser.json's require-dev we can see that
+1. PHP UNIT  will be used as a tester.
+2. It is already installed in Laravel.
+3. It is located inside compser.json's require-dev 
 4. which is "phpunit/phpunit": "^9.3.3" <br>
 
 ![PHPUnit](https://i.ibb.co/HX1ckhG/phpunit.png)
