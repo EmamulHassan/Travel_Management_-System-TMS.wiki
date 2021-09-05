@@ -22,4 +22,5 @@ $ php artisan make:test UserTest
 ## For Testing a Function use the following command:
 $ php artisan test --filter UserTest
 
+--
 [Tutorial Link](https://www.youtube.com/watch?v=WNkNZbKsrH0)
