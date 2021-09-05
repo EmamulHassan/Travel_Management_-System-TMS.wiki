@@ -29,11 +29,17 @@ Controller name MUST be declared in PascalCasing. <br>
 #### Examples
 TaskController.php, BranchController.Php, FeedbackReadController.php
 
-### Function Name:
-User Defined Function names MUST be declared in camelCase(). <br/>
-Inside controller we will use the pre defined functions created from larravel resources. <br/>
+### Function Name(user defined function):
+User-Defined Function names MUST be declared in camelCase(). but we have to use smallcasing and detailed function names while making a function for feature testing.<br/>
+Inside controller, we will use the pre-defined functions created from Laravel resources. <br/>
 #### Example: 
 index(), create(), store(Request $request), edit($id).
+
+### Function Name(function used in feature testing):
+User-Defined Function names MUST be declared in camelCase(). but we have to use smallcasing and detailed function name while making a function for feature testing.<br/>
+
+#### Example: 
+branch_can_be_added_through_form(), feedback_can_be_added_through_form().
 
 ### Package Usage:
 We will use image intervention if we work with images and Larecipe for documentation tool purposes.<br/>
